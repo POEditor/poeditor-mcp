@@ -16,6 +16,7 @@ Drop-in config snippets for popular MCP clients. Replace `YOUR_POEDITOR_API_TOKE
 | Amazon Q Developer | [amazon_q.json](./amazon_q.json) | `~/.aws/amazonq/mcp.json` |
 | Gemini CLI | [gemini_cli.json](./gemini_cli.json) | `~/.gemini/settings.json` |
 | Augment | [augment.json](./augment.json) | VS Code settings → Augment MCP Servers |
+| Automatio | [automatio.md](./automatio.md) | Integrations → MCP → Add by URL — OAuth supported natively |
 
 After editing, **restart the client** for the server to load.
 
